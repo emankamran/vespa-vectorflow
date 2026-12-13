@@ -99,8 +99,4 @@ frontend tsc + Vitest + build on every push; the integration and e2e
 suites run locally against the live stack (they need Vespa and the
 seeded corpus).
 
-## Current status
 
-All phases (1–8) implemented and live-verified; see
-[`DEVELOPMENT_PROGRESS.md`](DEVELOPMENT_PROGRESS.md) for the phase log and
-[`docs/REPORT.md`](docs/REPORT.md) for the measured results summary.

@@ -2,7 +2,7 @@
 
 AI-powered hybrid search & relevance engineering platform built on **Vespa** — the actual search engine and vector database (BM25 lexical retrieval, HNSW vector retrieval, and hybrid ranking with configurable Vespa rank profiles), plus a real relevance-evaluation engine and performance benchmarking.
 
-> Full design: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) · Progress log: [`DEVELOPMENT_PROGRESS.md`](DEVELOPMENT_PROGRESS.md)
+> Full design: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) 
 
 ## Components
 

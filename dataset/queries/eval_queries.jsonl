@@ -1,0 +1,50 @@
+{"id": "q01", "text": "kubectl rollout undo deployment", "intent": "exact identifier - rollback a deployment"}
+{"id": "q02", "text": "HorizontalPodAutoscaler", "intent": "exact technical identifier"}
+{"id": "q03", "text": "automatically scale pods based on CPU utilization", "intent": "conceptual paraphrase of autoscaling (vector should help)"}
+{"id": "q04", "text": "liveness and readiness probes", "intent": "exact term pair"}
+{"id": "q05", "text": "health checks to detect and restart hung containers", "intent": "semantic paraphrase of probes (token-disjoint)"}
+{"id": "q06", "text": "kubeconfig", "intent": "single identifier"}
+{"id": "q07", "text": "configure access to multiple clusters", "intent": "near-verbatim title"}
+{"id": "q08", "text": "graceful node shutdown", "intent": "exact term (operations)"}
+{"id": "q09", "text": "what happens to pods when a worker machine goes offline", "intent": "conceptual paraphrase of node failure handling"}
+{"id": "q10", "text": "etcd backup and restore", "intent": "exact identifier (ops)"}
+{"id": "q11", "text": "highly available control plane setup", "intent": "conceptual - HA clusters"}
+{"id": "q12", "text": "kubeadm", "intent": "single identifier"}
+{"id": "q13", "text": "declare network policy", "intent": "near-verbatim title"}
+{"id": "q14", "text": "restrict traffic between pods", "intent": "semantic paraphrase of network policies"}
+{"id": "q15", "text": "PersistentVolumeClaim", "intent": "exact identifier"}
+{"id": "q16", "text": "persistent storage for stateful workloads", "intent": "conceptual - storage"}
+{"id": "q17", "text": "change the default StorageClass", "intent": "verbatim title"}
+{"id": "q18", "text": "run Kubernetes in multiple availability zones", "intent": "paraphrase of 'Running in multiple zones'"}
+{"id": "q19", "text": "role based access control", "intent": "identifier expansion (RBAC)"}
+{"id": "q20", "text": "garbage collection of terminated objects", "intent": "exact term + qualifier"}
+{"id": "q21", "text": "view logs of a running container", "intent": "task-oriented phrasing"}
+{"id": "q22", "text": "container runtime interface", "intent": "exact identifier (CRI)"}
+{"id": "q23", "text": "encrypt secrets with a key management service", "intent": "conceptual - KMS provider"}
+{"id": "q24", "text": "port forward to a service for local debugging", "intent": "task paraphrase of Use Port Forwarding"}
+{"id": "q25", "text": "connect a frontend to a backend using services", "intent": "verbatim title"}
+{"id": "q26", "text": "custom resource definitions", "intent": "exact identifier (CRD)"}
+{"id": "q27", "text": "request body validation with Pydantic models", "intent": "exact tech (FastAPI)"}
+{"id": "q28", "text": "share a database connection across a request handler", "intent": "semantic paraphrase of dependency injection with sessions"}
+{"id": "q29", "text": "asynchronous request handling", "intent": "conceptual - async endpoints"}
+{"id": "q30", "text": "WebSockets", "intent": "single identifier"}
+{"id": "q31", "text": "cross origin resource sharing", "intent": "identifier expansion (CORS)"}
+{"id": "q32", "text": "OAuth2 scopes", "intent": "exact identifier"}
+{"id": "q33", "text": "customize response headers", "intent": "paraphrase of Response Headers"}
+{"id": "q34", "text": "background tasks after responding", "intent": "paraphrase (FastAPI background tasks)"}
+{"id": "q35", "text": "distributed training of neural networks", "intent": "conceptual - Ray Train"}
+{"id": "q36", "text": "checkpoint training progress", "intent": "exact term"}
+{"id": "q37", "text": "resume an interrupted training run after a failure", "intent": "semantic paraphrase of checkpointing"}
+{"id": "q38", "text": "hyperparameter tuning", "intent": "conceptual - Ray Tune"}
+{"id": "q39", "text": "serve machine learning models online with autoscaling", "intent": "conceptual - Ray Serve"}
+{"id": "q40", "text": "batch incoming inference requests dynamically", "intent": "paraphrase of Dynamic Request Batching"}
+{"id": "q41", "text": "fault tolerance for actors", "intent": "near-verbatim title"}
+{"id": "q42", "text": "what happens to in-memory objects when a worker dies", "intent": "semantic paraphrase of object fault tolerance"}
+{"id": "q43", "text": "programmatic cluster scaling", "intent": "verbatim title"}
+{"id": "q44", "text": "deploy Ray on Kubernetes", "intent": "near-verbatim title"}
+{"id": "q45", "text": "GPU serving for large language models", "intent": "conceptual - vLLM / LLM serving"}
+{"id": "q46", "text": "multi LoRA adapter deployment", "intent": "exact identifier"}
+{"id": "q47", "text": "reinforcement learning environments", "intent": "exact term (RLlib)"}
+{"id": "q48", "text": "process large datasets in parallel", "intent": "conceptual - Ray Data"}
+{"id": "q49", "text": "iterate over records in a distributed dataset", "intent": "paraphrase of Iterating over data"}
+{"id": "q50", "text": "troubleshoot a cluster that will not start", "intent": "task-oriented - Troubleshooting"}

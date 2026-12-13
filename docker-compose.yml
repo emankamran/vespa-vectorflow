@@ -1,0 +1,57 @@
+services:
+  # Vespa is the search engine AND vector database (SRS §1.1) — not a proxy
+  # for any other store. Image tag pinned for reproducibility.
+  vespa:
+    image: vespaengine/vespa:8.797.12
+    hostname: vespa-container
+    ports:
+      - "8080:8080"   # Query API + Document V3 feed API
+      - "19071:19071" # config server deploy API (dev-time app package deployment)
+    volumes:
+      - vespa_var:/opt/vespa/var
+      - vespa_logs:/opt/vespa/logs
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8080/state/v1/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 90s
+    # Vespa needs roughly 4 GB to start comfortably — in Docker Desktop set
+    # Settings > Resources > Memory to at least 6 GB.
+
+  backend:
+    build: ./backend
+    environment:
+      SEARCHLAB_VESPA_QUERY_URL: http://vespa:8080
+      SEARCHLAB_VESPA_CONFIG_URL: http://vespa:19071
+      SEARCHLAB_SQLITE_PATH: /data/searchlab.db
+    volumes:
+      - backend_data:/data
+      # Evaluation dataset (corpus/queries/judgments) for `python -m app.cli
+      # seed-dataset` — read-only: the backend never modifies the dataset.
+      - ./dataset:/dataset:ro
+    ports:
+      - "8000:8000"
+    depends_on:
+      vespa:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    # Live-mount the source for Vite HMR during development; node_modules
+    # stays from the image (named anonymous volume).
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    environment:
+      # Vite dev-server proxy target inside the compose network.
+      VITE_PROXY_TARGET: http://backend:8000
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  vespa_var:
+  vespa_logs:
+  backend_data:

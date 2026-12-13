@@ -1,0 +1,6 @@
+/* SearchLab keeps styling in Mantine; this file only holds page-level tweaks. */
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}

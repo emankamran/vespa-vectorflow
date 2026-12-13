@@ -1,4 +1,4 @@
-# SearchLab — Final Engineering Report
+# VectorFlow — Final Engineering Report
 
 December 2026. Every number in this report was **measured by actually
 executing** the system on the development machine (Docker Desktop, 5 GB VM,
